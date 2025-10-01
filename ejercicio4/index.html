@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de Jubilación (AR)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Calculadora de Jubilación</h1>
+    <p class="subtitle">Ejercicio práctico: variables, entradas del usuario y condicionales.</p>
+  </header>
+
+  <main class="container">
+    
+
+    <form id="formJubilacion" class="card" novalidate>
+      <h2>Datos del usuario</h2>
+      <div class="field">
+        <label for="edad">Edad</label>
+        <input type="number" id="edad" name="edad" min="0" max="120" placeholder="Ej: 60" required />
+        <small class="hint">Ingresa tu edad en años.</small>
+      </div>
+
+      <fieldset class="field">
+        <legend>Género</legend>
+        <label class="radio">
+          <input type="radio" name="genero" value="f" required />
+          Mujer
+        </label>
+        <label class="radio">
+          <input type="radio" name="genero" value="m" required />
+          Hombre
+        </label>
+      </fieldset>
+
+      <button type="submit" class="btn">Calcular</button>
+      <button type="button" id="btnReset" class="btn btn-secondary">Limpiar</button>
+
+      <output id="resultado" class="result" role="status" aria-live="polite"></output>
+    </form>
+
+    
+  </main>
+
+  
+
+  <script src="app.js"></script>
+</body>
+</html>
